@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<header class="nav-block">
+  <div class="container">
+    <nav class="bg-white px-0 navbar navbar-expand-lg navbar-light">
+
+      <a class="navbar-brand" href="#hero">
+        <img src="images/logo.png" alt="Logo" style="height:40px;">
+      </a>
+
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#mainNav"
+              aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="mx-auto navbar-nav">
+          <li class="px-lg-3 nav-item"><a class="nav-link" href="#about">О чем курс</a></li>
+          <li class="px-lg-3 nav-item"><a class="nav-link" href="#materials">Программа курса</a></li>
+          <li class="px-lg-3 nav-item"><a class="nav-link" href="#faq">Эксперт</a></li>
+          <li class="px-lg-3 nav-item"><a class="nav-link" href="#tariffs">Записаться на курс</a></li>
+          <li class="px-lg-3 nav-item"><a class="nav-link" href="#contacts">Контакты</a></li>
+        </ul>
+
+        <ul class="flex-row navbar-nav">
+          <li class="mr-3 nav-item">
+            <a class="p-0 nav-link" href="#"><img src="images/telegram.svg" width="30" height="30" alt="Telegram"></a>
+          </li>
+          <li class="nav-item">
+            <a class="p-0 nav-link" href="#"><img src="images/whatsapp.svg" width="30" height="30" alt="WhatsApp"></a>
+          </li>
+        </ul>
+      </div>
+
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero-block" id="hero">
+  <div class="container">
+    <div class="align-items-center row">
+
+      <div class="hero-left col-lg-6">
+        <h1 class="hero-title">ПЕТЕРБУРГ<br>СКВОЗЬ ГОДА</h1>
+        <div class="hero-subtitle">С ВЛАДИМИРОМ ЗАРУЦКИМ</div>
+
+        <ul class="hero-list">
+          <li>Нарисуйте <b>12 пейзажей</b>: от ретро Петербурга до сегодняшних дней</li>
+          <li>Изучите <b>способы передачи особенностей архитектуры</b> с помощью акварели</li>
+          <li>Научитесь передавать <b>художественные образы и замыслы</b></li>
+        </ul>
+
+        <!-- плавный переход вниз -->
+        <a href="#tariffs" class="btn hero-btn">УЗНАТЬ ПОДРОБНОСТИ</a>
+      </div>
+
+      <div class="hero-right col-lg-6">
+        <div class="hero-visual">
+          <div class="hero-poster">
+            <img src="images/p1.png" alt="Петербург акварель">
+          </div>
+          <div class="hero-brushes">
+            <img src="images/brush.png" alt="Кисточки">
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- cards -->
+    <div class="row hero-stats">
+      <div class="mb-3 col-12 col-md-6 col-lg-3">
+        <div class="hero-card">
+          <div class="hero-card-title">Материал:</div>
+          <div class="hero-card-text">акварель</div>
+        </div>
+      </div>
+
+      <div class="mb-3 col-12 col-md-6 col-lg-3">
+        <div class="hero-card">
+          <div class="hero-card-title">Количество картин:</div>
+          <div class="hero-card-text">12</div>
+        </div>
+      </div>
+
+      <div class="mb-3 col-12 col-md-6 col-lg-3">
+        <div class="hero-card">
+          <div class="hero-card-title">Продолжительность:</div>
+          <div class="hero-card-text">20 часов</div>
+        </div>
+      </div>
+
+      <div class="mb-3 col-12 col-md-6 col-lg-3">
+        <div class="hero-card">
+          <div class="hero-card-title">Доступ:</div>
+          <div class="hero-card-text">бессрочный</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="forwho-grid-section" id="about">
+  <div class="container">
+    <div class="forwho-grid">
+      <div class="forwho-card">
+        <h3 class="forwho-title">ДЛЯ КОГО БУДЕТ<br>ПОЛЕЗЕН КУРС</h3>
+        <p class="forwho-text">
+          На моем курсе «Петербург сквозь года с Владимиром Заруцким»
+          вы научитесь рисовать акварелью городские пейзажи.
+          Этот курс для тех, кто хочет <b>научиться или усовершенствовать свои навыки в акварели</b>.
+          Уверен, вам понравится!
+        </p>
+      </div>
+
+      <div class="forwho-image">
+        <img src="images/fwcard.jpg" alt="Для кого курс">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MATERIALS -->
+<section class="bg-white py-5 materials-ui" id="materials">
+  <div class="container">
+    <h2 class="mb-5 text-center materials-ui__title">МАТЕРИАЛЫ НА КУРС</h2>
+
+    <div class="align-items-start text-center row">
+      <div class="mb-4 col-12 col-md-6 col-lg-3">
+        <div class="materials-ui__item">
+          <img class="materials-ui__icon" src="images/paint-panel.png" alt="Краски">
+          <div class="materials-ui__name">Краски</div>
+          <button type="button" class="materials-ui__btn js-toggle" data-target="#paintsList">СПИСОК КРАСОК</button>
+        </div>
+      </div>
+
+      <div class="mb-4 col-12 col-md-6 col-lg-3">
+        <div class="materials-ui__item">
+          <img class="materials-ui__icon" src="images/kistochki.png" alt="Кисти">
+          <div class="materials-ui__name">Кисти</div>
+          <button type="button" class="materials-ui__btn js-toggle" data-target="#brushesList">СПИСОК КИСТЕЙ</button>
+        </div>
+      </div>
+
+      <div class="mb-4 col-12 col-md-6 col-lg-3">
+        <div class="materials-ui__item">
+          <img class="materials-ui__icon" src="images/paper.png" alt="Бумага">
+          <div class="materials-ui__name">Бумага</div>
+          <div class="materials-ui__hint"><p class="mb-0">300гр/м, хлопок Saunders Waterford, Палаццо</p></div>
+        </div>
+      </div>
+
+      <div class="mb-4 col-12 col-md-6 col-lg-3">
+        <div class="materials-ui__item">
+          <img class="materials-ui__icon" src="images/pancel.png" alt="Карандаш">
+          <div class="materials-ui__name">Карандаш 2B, 3B</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- dropdown overlay container -->
+    <div class="mt-2 materials-ui__lists">
+
+      <div id="paintsList" class="materials-ui__drop">
+        <div class="materials-ui__box">
+          <div class="row">
+            <div class="col-12 col-md-6">
+              <ul class="materials-ui__list">
+                <li>Кобальт лазурно-голубой</li><li>Горизонт синий</li><li>Кобальт бирюзовый</li>
+                <li>Церулеум</li><li>Королевская голубая</li><li>Сепия</li>
+                <li>Кадмий жёлтый средний</li><li>Сиена натуральная</li><li>Охра красная</li>
+              </ul>
+            </div>
+            <div class="col-12 col-md-6">
+              <ul class="materials-ui__list">
+                <li>Сиена жжёная</li><li>Пиррол оранжевый</li><li>Кадмий красный светлый</li>
+                <li>Опера</li><li>Краплак красный тёмный</li><li>Марганцевый фиолетовый</li>
+                <li>Индиго</li><li>Ультрамарин</li><li>Кобальт</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="brushesList" class="materials-ui__drop">
+        <div class="materials-ui__box">
+          <div class="row">
+            <div class="col-12 col-md-6">
+              <ul class="materials-ui__list">
+                <li>Кисть круглая №2</li><li>Кисть круглая №6</li><li>Кисть круглая №10</li>
+                <li>Кисть плоская №10</li><li>Кисть плоская №20</li>
+              </ul>
+            </div>
+            <div class="col-12 col-md-6">
+              <ul class="materials-ui__list">
+                <li>Белка или синтетика</li><li>Кисть для деталей</li><li>Флейц (по желанию)</li>
+                <li>Лайнер/риппер (по желанию)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="my-4 materials-ui__line"></div>
+    <div class="text-center materials-ui__note">Всё это рекомендации, не обязательно использовать то же самое!</div>
+  </div>
+</section>
+
+<!-- TARIFFS -->
+<section class="tariffs2" id="tariffs">
+  <div class="container">
+    <h2 class="text-center tariffs2__title">ТАРИФЫ</h2>
+
+    <div class="justify-content-center row">
+
+      <div class="mb-4 col-12 col-md-6 col-lg-4">
+        <div class="tcard" data-price-rub="4990" data-old-price-rub="7990">
+          <div class="tcard__head">РИСУЮ САМ</div>
+          <div class="tcard__thumbs"><img src="images/tarif.png" alt=""></div>
+
+          <ul class="tcard__list">
+            <li>12 пейзажей: от ретро Петербурга до сегодняшних дней</li>
+            <li>17 уроков: теория + практика + развивающие упражнения</li>
+            <li class="muted">Личная часовая онлайн-консультация с экспертом курса</li>
+          </ul>
+
+          <div class="tcard__prices">
+            <div class="tcard__old js-old-price"></div>
+            <div class="tcard__price js-price"></div>
+          </div>
+
+          <div class="tcard__currency">
+            <button type="button" class="cur-btn is-active" data-currency="RUB">₽</button>
+            <button type="button" class="cur-btn" data-currency="USD">$</button>
+          </div>
+
+          <a href="#" class="btn tcard__cta">ПРИНЯТЬ УЧАСТИЕ</a>
+        </div>
+      </div>
+
+      <div class="mb-4 col-12 col-md-6 col-lg-4">
+        <div class="tcard" data-price-rub="5990" data-old-price-rub="9990">
+          <div class="tcard__head">С ПОДДЕРЖКОЙ</div>
+          <div class="tcard__thumbs"><img src="images/tarif.png" alt=""></div>
+
+          <ul class="tcard__list">
+            <li>12 пейзажей: от ретро Петербурга до сегодняшних дней</li>
+            <li>17 уроков: теория + практика + развивающие упражнения</li>
+            <li class="muted">Личная часовая онлайн-консультация с экспертом курса</li>
+          </ul>
+
+          <div class="tcard__prices">
+            <div class="tcard__old js-old-price"></div>
+            <div class="tcard__price js-price"></div>
+          </div>
+
+          <div class="tcard__currency">
+            <button type="button" class="cur-btn is-active" data-currency="RUB">₽</button>
+            <button type="button" class="cur-btn" data-currency="USD">$</button>
+          </div>
+
+          <a href="#" class="btn tcard__cta">ПРИНЯТЬ УЧАСТИЕ</a>
+        </div>
+      </div>
+
+      <div class="mb-4 col-12 col-md-6 col-lg-4">
+        <div class="tcard" data-price-rub="15990" data-old-price-rub="25990">
+          <div class="tcard__head">VIP</div>
+          <div class="tcard__thumbs"><img src="images/tarif.png" alt=""></div>
+
+          <ul class="tcard__list">
+            <li>12 пейзажей: от ретро Петербурга до сегодняшних дней</li>
+            <li>17 уроков: теория + практика + развивающие упражнения</li>
+            <li>Личная часовая онлайн-консультация с экспертом курса</li>
+          </ul>
+
+          <div class="tcard__prices">
+            <div class="tcard__old js-old-price"></div>
+            <div class="tcard__price js-price"></div>
+          </div>
+
+          <div class="tcard__currency">
+            <button type="button" class="cur-btn is-active" data-currency="RUB">₽</button>
+            <button type="button" class="cur-btn" data-currency="USD">$</button>
+          </div>
+
+          <a href="#" class="btn tcard__cta">ПРИНЯТЬ УЧАСТИЕ</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="bg-white py-5 faq" id="faq">
+  <div class="container">
+    <h2 class="mb-4 text-center faq-title">ЧАСТЫЕ ВОПРОСЫ</h2>
+
+    <div id="faqAccordion" class="faq-accordion">
+      <div class="faq-item">
+        <button class="faq-btn" type="button" data-toggle="collapse" data-target="#faq1"
+                aria-expanded="true" aria-controls="faq1">
+          Я совсем не умею рисовать. Стоит ли мне идти на курс?
+          <span class="faq-arrow"></span>
+        </button>
+        <div id="faq1" class="collapse show" data-parent="#faqAccordion">
+          <div class="faq-body">
+            Конечно стоит! Курс специально построен так что сначала идут простые картины а потом более сложные, так что вы успеете влиться в процесс и достичь высоких результатов!
+            Для опытных художников курс также будет полезен. Вы сможете ещё больше отработать технику, а также увеличить свою насмотренность.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn collapsed" type="button" data-toggle="collapse" data-target="#faq2"
+                aria-expanded="false" aria-controls="faq2">
+          Как устроена обратная связь?
+          <span class="faq-arrow"></span>
+        </button>
+        <div id="faq2" class="collapse" data-parent="#faqAccordion">
+          <div class="faq-body">
+            В конце урока вы выложите фотографию своей работы. У преподавателя будет возможность оставить к вашей работе текстовый, графический (пометки на рисунке), а также аудио-комментарий.
+            В нижней части каждого урока будет блок комментариев, где можно задавать любые вопросы по обучению.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer" id="contacts">
+  <div class="text-center container">
+    <a href="#" class="footer-link">Политика приватности</a>
+    <p class="footer-text">По всем вопросам вы можете писать в службу поддержки:</p>
+    <a href="mailto:admin@sobakarisovaka.ru" class="footer-mail">admin@sobakarisovaka.ru</a>
+    <p class="footer-copy">© 2026, ИП Косенко Андрей Владимирович, ОГРН 308614728400011</p>
+  </div>
+</footer>
+
+<!-- Scripts: Bootstrap, Popper, jquery -->
+<script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+<script src="js/main.js"></script>
+</body>
+</html>
